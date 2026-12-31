@@ -1,0 +1,35 @@
+<?php
+
+return [
+    'accepted' => ':attribute harus disetujui.',
+    'after_or_equal' => ':attribute tidak boleh sebelum :date.',
+    'array' => ':attribute harus berupa daftar.',
+    'boolean' => ':attribute harus ya atau tidak.',
+    'current_password' => 'Kata sandi lama salah.',
+    'date_format' => ':attribute harus tanggal berformat TTTT-BB-HH.',
+    'different' => ':attribute harus berbeda dari :other.',
+    'distinct' => ':attribute tidak boleh ganda.',
+    'exists' => ':attribute tidak ditemukan.',
+    'file' => ':attribute harus berupa berkas.',
+    'in' => 'Pilihan :attribute tidak dikenal.',
+    'integer' => ':attribute harus angka bulat.',
+    'max' => [
+        'array' => ':attribute paling banyak :max isian.',
+        'file' => 'Ukuran :attribute paling besar :max KB.',
+        'numeric' => ':attribute paling besar :max.',
+        'string' => ':attribute paling panjang :max karakter.',
+    ],
+    'mimes' => ':attribute harus berkas berjenis :values.',
+    'min' => [
+        'array' => ':attribute paling sedikit :min isian.',
+        'numeric' => ':attribute paling kecil :min.',
+        'string' => ':attribute paling pendek :min karakter.',
+    ],
+    'present' => ':attribute harus dikirim.',
+    'required' => ':attribute wajib diisi.',
+    'required_if' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah dipakai.',
+    'uploaded' => ':attribute gagal diunggah.',
+    'uuid' => ':attribute tidak sah.',
+];
